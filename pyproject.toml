@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hvac-field-toolkit"
+version = "0.1.0"
+description = "Transparent HVAC field calculators and diagnostic templates for service technicians"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Tanner Bouknight" }]
+
+[project.scripts]
+hvac-toolkit = "hvac_field_toolkit.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
